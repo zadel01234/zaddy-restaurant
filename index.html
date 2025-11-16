@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zaddy - Modern Dining Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="logo">Zaddy</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="cta-btn">Reserve Table</button>
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <div class="menu-overlay" id="menuOverlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="nav-links">
+            <li><a href="#home" onclick="closeMobileMenu()">Home</a></li>
+            <li><a href="#menu" onclick="closeMobileMenu()">Menu</a></li>
+            <li><a href="#about" onclick="closeMobileMenu()">About</a></li>
+            <li><a href="#contact" onclick="closeMobileMenu()">Contact</a></li>
+        </ul>
+        <button class="cta-btn" onclick="handleReservation(); closeMobileMenu();">Reserve Table</button>
+    </div>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Experienc Culinary Excellence</h1>
+            <p>Discover a symphony of flavors crafted with passion, precision, and the finest ingredients. Every dish tells a story.</p>
+            <div class="hero-buttons">
+                <button class="primary-btn" onclick="scrollToSection('menu')">View Menu</button>
+                <button class="secondary-btn" onclick="handleReservation()">Book a Table</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="food-card">
+                <div class="food-emoji">🍜</div>
+                <h3>Signature Ramen</h3>
+                <p>Handcrafted daily with 24-hour broth</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="section-header">
+            <span class="section-tag">Why Choose Us</span>
+            <h2>Exceptional Dining Experience</h2>
+            <p>We combine culinary artistry with warm hospitality to create unforgettable moments</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <span class="feature-icon">👨‍🍳</span>
+                <h3>Master Chefs</h3>
+                <p>Award-winning culinary team with decades of combined experience creating innovative dishes</p>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">🌿</span>
+                <h3>Fresh Ingredients</h3>
+                <p>Farm-to-table commitment with locally sourced, organic produce delivered daily</p>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">✨</span>
+                <h3>Ambiance</h3>
+                <p>Sophisticated yet comfortable atmosphere perfect for any occasion</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-preview" id="menu">
+        <div class="section-header">
+            <span class="section-tag">Our Menu</span>
+            <h2>Signature Dishes</h2>
+            <p>Explore our curated selection of chef specialties</p>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="menu-item-image">🍕</div>
+                <div class="menu-item-content">
+                    <h3>Pineapple Pizza</h3>
+                    <p>Pineapple-fired pizza with black truffle oil and fresh mozzarella</p>
+                    <div class="menu-item-footer">
+                        <span class="price">$24</span>
+                        <button class="order-btn" onclick="handleOrder('Truffle Margherita')">Order Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-image">🥩</div>
+                <div class="menu-item-content">
+                    <h3>Medium Rare</h3>
+                    <p>Medium rare stake with roasted vegetables and red wine reduction</p>
+                    <div class="menu-item-footer">
+                        <span class="price">$68</span>
+                        <button class="order-btn" onclick="handleOrder('Wagyu Ribeye')">Order Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-image">🍰</div>
+                <div class="menu-item-content">
+                    <h3>Vanilla Cake</h3>
+                    <p>Vanilla cake on Italian classic with premium matcha and mascarpone</p>
+                    <div class="menu-item-footer">
+                        <span class="price">$16</span>
+                        <button class="order-btn" onclick="handleOrder('Matcha Tiramisu')">Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready for an Unforgettable Experience?</h2>
+        <p>Reserve your table today and embark on a culinary journey</p>
+        <button class="cta-btn" onclick="handleReservation()">Make Reservation</button>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Zaddy</h4>
+                <p style="color: #999; margin-top: 15px;">Modern dining redefined with passion and excellence.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section" id="contact">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:+1234567890">+234 8081792100</a></li>
+                    <li><a href="mailto:hello@Zaddy.com">hello@zaddy.com</a></li>
+                    <li><a href="#">123 Culinary Street, Ibadan</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Hours</h4>
+                <ul>
+                    <li style="color: #999;">Mon - Fri: 11am - 11pm</li>
+                    <li style="color: #999;">Sat - Sun: 10am - 12am</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Zaddy Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
